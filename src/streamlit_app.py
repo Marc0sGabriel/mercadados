@@ -106,7 +106,6 @@ def run_app():
             cadastrar_produto(nome, custo, preco, estoque)
             emojis = [
                 {"emoji": "🎉", "score": 0.5},
-                {"emoji": "🎊", "score": 0.5},
             ]
             confetti(emojis) # type: ignore
             st.write(f"Produto '{nome}' cadastrado com sucesso! ✅")
