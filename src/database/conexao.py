@@ -2,7 +2,7 @@ import sqlite3
 
 def conectar_banco():
     # insira o caminho do banco de dados aqui
-    conn = sqlite3.connect('data/dados_mercadinho.db')
+    conn = sqlite3.connect('dados_mercadinho.db')
     conn.execute("PRAGMA foreign_keys = ON") # Habilita o uso de chaves estrangeiras
     cursor = conn.cursor()
     return conn, cursor
@@ -47,5 +47,5 @@ def criar_tabelas():
     
     conn.commit()
     conn.close()
-
+criar_tabelas()
 
